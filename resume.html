@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume | Your Name</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- JS -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+<div class="page-wrapper">
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+
+    <header>
+        <div class="container header-inner">
+            <div class="brand">
+                <div class="brand-logo">YK</div>
+                <div class="brand-text">
+                    <span class="brand-name">Your name</span>
+                    <span class="brand-tagline">Student • Web Developer</span>
+                </div>
+            </div>
+
+            <div class="header-right">
+                <button id="toggle-theme-btn" class="btn btn-ghost small-btn">
+                    🌙 Theme
+                </button>
+
+                <button id="menu-toggle" class="menu-btn">☰</button>
+
+                <ul class="nav-links">
+                    <li><a href="index.html">Bio-Data</a></li>
+                    <li><a href="resume.html" class="active">Resume</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main class="container container-main">
+        <!-- Resume Header -->
+        <section class="card hero-card resume-hero fade-in">
+            <div class="resume-hero-left">
+                <h1>Bhuvan</h1>
+                <p class="role">Computer Science Student · Web Developer</p>
+                <div class="tags">
+                    <span class="pill">HTML</span>
+                    <span class="pill">CSS</span>
+                    <span class="pill">JavaScript</span>
+                    <span class="pill">C / C++</span>
+                </div>
+            </div>
+            <div class="resume-hero-right">
+                <ul class="contact-list">
+                    <li>📧 youremail@example.com</li>
+                    <li>📱 +91-9876543210</li>
+                    <li>📍 City, State, India</li>
+                    <li>🔗 linkedin.com/in/yourprofile</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Objective -->
+        <section class="card fade-in">
+            <h2 class="section-title">Career Objective</h2>
+            <p>
+                To obtain a challenging position in a reputed organization where I can apply my technical, analytical,
+                and problem-solving skills to contribute to the growth of the company while continuously improving my knowledge.
+            </p>
+        </section>
+
+        <!-- Education -->
+        <section class="card fade-in">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>B.E. in Computer Science &amp; Engineering</h3>
+                    <p class="timeline-meta">XYZ Institute of Technology, VTU · 2022 – 2026</p>
+                    <p>CGPA: 8.5 / 10</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>PUC (12th Standard)</h3>
+                    <p class="timeline-meta">ABC PU College · 2020 – 2022</p>
+                    <p>Percentage: 90%</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>SSLC (10th Standard)</h3>
+                    <p class="timeline-meta">ABC High School · 2020</p>
+                    <p>Percentage: 92%</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="card fade-in">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skills-column">
+                    <h3>Programming</h3>
+                    <ul>
+                        <li>C, C++</li>
+                        <li>Java</li>
+                        <li>Python</li>
+                    </ul>
+                </div>
+                <div class="skills-column">
+                    <h3>Web Technologies</h3>
+                    <ul>
+                        <li>HTML5, CSS3</li>
+                        <li>JavaScript, jQuery</li>
+                    </ul>
+                </div>
+                <div class="skills-column">
+                    <h3>Database & Tools</h3>
+                    <ul>
+                        <li>MySQL, PostgreSQL</li>
+                        <li>Git, GitHub, VS Code</li>
+                    </ul>
+                </div>
+                <div class="skills-column">
+                    <h3>Others</h3>
+                    <ul>
+                        <li>Operating Systems: Windows, Linux</li>
+                        <li>Good understanding of OOP & DBMS</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="card fade-in">
+            <h2 class="section-title">Academic Projects</h2>
+
+            <div class="project">
+                <h3>Quiz Management System (Web Application)</h3>
+                <p class="project-tech">Technologies: HTML, CSS, JavaScript, PHP, MySQL</p>
+                <p>
+                    Developed a responsive web application for teachers and students to create, manage, and attempt quizzes.
+                    Implemented secure login, quiz timer, result analysis, and role-based access control.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Dot Product Performance Analysis using OpenMP</h3>
+                <p class="project-tech">Technologies: C, OpenMP</p>
+                <p>
+                    Implemented serial and parallel versions of dot product computation to analyze speedup and efficiency.
+                    Measured execution time, plotted graphs, and prepared a detailed performance report.
+                </p>
+            </div>
+        </section>
+
+        <!-- Achievements -->
+        <section class="card fade-in">
+            <h2 class="section-title">Achievements & Certifications</h2>
+            <ul class="simple-list">
+                <li>Finalist in XYZ Hackathon 2025 for “Quiz Management Website”.</li>
+                <li>Completed online course on “Introduction to Machine Learning”.</li>
+                <li>2nd prize in college-level coding competition.</li>
+            </ul>
+        </section>
+
+        <!-- Strengths & Hobbies -->
+        <section class="two-column card fade-in">
+            <div>
+                <h2 class="section-title">Strengths</h2>
+                <ul class="simple-list">
+                    <li>Quick learner and self-motivated.</li>
+                    <li>Good communication and teamwork skills.</li>
+                    <li>Ability to work under pressure and meet deadlines.</li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="section-title">Hobbies & Interests</h2>
+                <ul class="simple-list">
+                    <li>Coding and building small web apps.</li>
+                    <li>Reading tech blogs and articles.</li>
+                    <li>Playing chess and badminton.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Bhuvan · Designed with ***</p>
+    </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bio-Data | Your Name</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- JS -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+<div class="page-wrapper">
+    <!-- Decorative background blobs -->
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+
+    <header>
+        <div class="container header-inner">
+            <div class="brand">
+                <div class="brand-logo">YK</div>
+                <div class="brand-text">
+                    <span class="brand-name">Your Name</span>
+                    <span class="brand-tagline">Student • Web Developer</span>
+                </div>
+            </div>
+
+            <div class="header-right">
+                <button id="toggle-theme-btn" class="btn btn-ghost small-btn">
+                    🌙 Theme
+                </button>
+
+                <button id="menu-toggle" class="menu-btn">☰</button>
+
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Bio-Data</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main class="container container-main">
+        <!-- Hero / Intro -->
+        <section class="card hero-card fade-in">
+            <div class="hero-badge">Bio-Data</div>
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Hello, I'm<span class="highlight"> Bhuvan</span></h1>
+                    <p class="hero-subtitle">
+                        Passionate Computer Science student with interest in
+                        <span class="pill">Web Development</span>
+                        <span class="pill">Problem Solving</span>
+                        <span class="pill">Software Engineering</span>
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="resume.html" class="btn btn-primary">View Resume</a>
+                        <a href="#personal-details" class="btn btn-outline">View Bio-Data</a>
+                    </div>
+                </div>
+
+                <div class="hero-photo">
+                    <div class="photo-ring">
+                        <img src="avatar.jpg" alt="Profile Photo" class="profile-pic">
+                    </div>
+                    <p class="status-chip">Open to opportunities</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Personal Details -->
+        <section id="personal-details" class="card fade-in">
+            <h2 class="section-title">Personal Details</h2>
+            <div class="table-wrapper">
+                <table class="biodata-table">
+                    <tr>
+                        <th>Name</th>
+                        <td>Bhuvan S Kumar</td>
+                    </tr>
+                    <tr>
+                        <th>Date of Birth</th>
+                        <td>16 AUG 2005</td>
+                    </tr>
+                    <tr>
+                        <th>Gender</th>
+                        <td>Male</td>
+                    </tr>
+                    <tr>
+                        <th>Nationality</th>
+                        <td>Indian</td>
+                    </tr>
+                    <tr>
+                        <th>Languages Known</th>
+                        <td>English, Hindi, Kannada</td>
+                    </tr>
+                    <tr>
+                        <th>Address</th>
+                        <td>#123, Street Name, City, State, PIN</td>
+                    </tr>
+                    <tr>
+                        <th>Phone</th>
+                        <td>+91-9876543210</td>
+                    </tr>
+                    <tr>
+                        <th>Email</th>
+                        <td>bhuvanskumar2005@gmail.com</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+        <!-- Family -->
+        <section class="card fade-in">
+            <h2 class="section-title">Family Details</h2>
+            <div class="table-wrapper">
+                <table class="biodata-table">
+                    <tr>
+                        <th>Father's Name</th>
+                        <td>xxx</td>
+                    </tr>
+                    <tr>
+                        <th>Mother's Name</th>
+                        <td>yyy</td>
+                    </tr>
+                    <tr>
+                        <th>Father's Occupation</th>
+                        <td>Occupation</td>
+                    </tr>
+                    <tr>
+                        <th>Mother's Occupation</th>
+                        <td>Occupation</td>
+                    </tr>
+                    <tr>
+                        <th>Siblings</th>
+                        <td>1 Brother, 1 Sister</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <!-- Declaration -->
+        <section class="card fade-in">
+            <h2 class="section-title">Declaration</h2>
+            <p class="declaration-text">
+                I hereby declare that the above information is true and correct to the best of my knowledge and belief.
+            </p>
+            <div class="declaration-footer">
+                <div>
+                    <p>Place: <strong>City</strong></p>
+                    <p>Date: <span id="current-date"></span></p>
+                </div>
+                <div class="signature-block">
+                    <p>Signature</p>
+                    <p class="sign-name">Your Name</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Bhuvan · Designed with ***</p>
+    </footer>
+</div>
+</body>
+</html>
